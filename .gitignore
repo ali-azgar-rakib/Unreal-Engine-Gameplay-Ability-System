@@ -1,0 +1,75 @@
+# ---- Unreal Engine ----
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/*/Binaries/
+Build/*/Intermediate/
+
+# Compiled builds
+*.exe
+*.dll
+*.lib
+*.app
+*.dylib
+*.so
+
+# Precompiled shaders & caches
+*.pch
+*.pdb
+*.obj
+
+# Logs & crash reports
+*.log
+*.dmp
+
+# Config files that should NOT be tracked
+# (Engine regenerates these)
+Saved/
+Intermediate/
+DerivedDataCache/
+
+# Ignore local project files
+.vscode/
+.idea/
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userprefs
+
+# Rider-specific
+.idea/
+*.DotSettings.user
+
+# Visual Studio
+.vs/
+*.VC.db
+
+# Unreal auto-generated project files
+# (Can be regenerated with UBT)
+*.xcodeproj
+*.xcworkspace
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Platform-specific
+.DS_Store
+Thumbs.db
+
+# Optional: If using Perforce artifacts
+*.p4ignore
+*.p4config
+
+# Plugins to exclude (optional)
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Ignore local build artifacts
+Build/Android/**/Intermediate/
+Build/Android/**/Gradle/
+
+# Packaging outputs
+Saved/StagedBuilds/
